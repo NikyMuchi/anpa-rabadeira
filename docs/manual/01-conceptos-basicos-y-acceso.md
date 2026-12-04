@@ -51,17 +51,17 @@ Sigue estos sencillos pasos desde tu ordenador o tableta (recomendamos usar Goog
    ```
    *(También puedes entrar desde la web pública bajando hasta el pie de página y haciendo clic en el enlace discreto que dice **🔒 Acceso administración**).*
 
-![Pantalla de inicio de sesión de Decap CMS con el aviso de entorno de pruebas](img/CAP-01-LOGIN.png)
-*Figura 1: Pantalla de inicio de sesión de Decap CMS en `/admin/` mostrando el aviso de entorno de pruebas y el botón central de acceso.*
+![Pantalla de inicio de sesión de Decap CMS en producción con el botón Iniciar sesión con GitHub](img/CAP-01-LOGIN.png)
+*Figura 1: Pantalla de inicio de sesión de Decap CMS en `/admin/` mostrando la cabecera institucional del panel, el acceso al Centro de Axuda / Manual y el botón central "Iniciar sesión con GitHub".*
 
-3. Haz clic en el botón azul: **Login with GitHub** (o **Iniciar sesión**).
+3. Haz clic en el botón central: **Iniciar sesión con GitHub**.
 4. Se abrirá una pequeña ventana emergente (*popup*):
    * Si ya tenías tu sesión de GitHub abierta en ese navegador, la ventana parpadeará unos segundos, confirmará tus permisos y se cerrará sola.
    * Si no tenías la sesión abierta, introduce tu correo/usuario de GitHub y tu contraseña, y pulsa en **Sign in**.
 5. Si es tu primera vez, GitHub te pedirá que autorices a la aplicación de la ANPA a gestionar el contenido. Haz clic en el botón verde **Authorize**.
 6. ¡Listo! La ventana emergente se cerrará y accederás directamente al panel principal de administración de la ANPA.
 
-> ⚠️ **Nota sobre verificación en vivo:** La apertura y cierre automático de la ventana de GitHub OAuth depende de que tu navegador permita las ventanas emergentes (*popups*) en esta dirección. Si pulsas el botón y no ocurre nada, revisa si tu navegador tiene un icono en la barra de direcciones que dice "Ventana emergente bloqueada" y pulsa "Permitir siempre".
+> 💡 **Nota sobre ventanas emergentes (*popups*):** La apertura y cierre automático de la ventana de GitHub OAuth depende de que tu navegador permita las ventanas emergentes en esta dirección. Si pulsas **Iniciar sesión con GitHub** y no ocurre nada, revisa si tu navegador muestra un icono en la barra de direcciones indicando "Ventana emergente bloqueada" y pulsa "Permitir siempre".
 
 ---
 
@@ -69,8 +69,8 @@ Sigue estos sencillos pasos desde tu ordenador o tableta (recomendamos usar Goog
 
 Al entrar, te encontrarás con una interfaz limpia y organizada en tres grandes zonas:
 
-![Panel principal de Decap CMS mostrando las 5 colecciones de contenido](img/CAP-02-PANEL-GENERAL.png)
-*Figura 2: Panel principal de Decap CMS con la barra superior de navegación, la barra lateral con las 5 colecciones y el listado de artículos.*
+![Panel principal de Decap CMS en producción mostrando las pestañas Contenido, Flujo Editorial y Medios junto a las 5 colecciones](img/CAP-02-PANEL-GENERAL.png)
+*Figura 2: Panel principal de Decap CMS con la cabecera institucional, las tres pestañas principales de navegación (Contenido, Flujo Editorial y Medios), el botón "Añadir rápido", la barra lateral con las 5 colecciones y el listado de artículos.*
 
 ### Zona A: La barra lateral izquierda (Las Colecciones)
 En el margen izquierdo verás las 5 secciones o archivadores temáticos de la web:
@@ -86,11 +86,11 @@ En el margen izquierdo verás las 5 secciones o archivadores temáticos de la we
 * ⚙️ **Datos Xerais da ANPA:** El nombre oficial, la descripción para Google y el correo de contacto general de la asociación.
 
 ### Zona B: La barra superior
-En la parte superior verás dos botones o pestañas de navegación:
-* **Contenido:** Es la vista por defecto. Te muestra los archivadores y te permite crear o editar cualquier texto.
-* **Flujo editorial (Workflow):** Un tablero visual que te muestra en qué estado se encuentra cada contenido (Borrador, En revisión o Listo para publicar). Lo explicaremos a fondo en el Módulo 2.
-* **Acceso a la Biblioteca de Medios:** Un botón en forma de icono de imágenes donde puedes ver todos los archivos y fotos subidos a la web.
-* **Tu perfil de usuario:** Arriba a la derecha verás tu foto o avatar de GitHub. Si pulsas sobre él, verás la opción **Cerrar sesión** (*Log out*).
+Justo debajo de la cabecera institucional de la ANPA (donde siempre tienes disponible el enlace verde **Centro de Axuda / Manual**), verás las **tres pestañas principales de navegación** y los controles de la derecha:
+* **Contenido:** Es la vista por defecto. Te muestra las 5 colecciones y te permite crear o editar cualquier artículo o página.
+* **Flujo Editorial:** Un tablero visual organizado en tres columnas (**Borradores**, **En revisión** y **Listo**) para gestionar tus cambios antes de publicarlos en la web pública. Lo explicaremos a fondo en el Módulo 2.
+* **Medios:** Acceso directo a la Biblioteca de Medios donde puedes consultar, subir y reutilizar las imágenes y archivos PDF de la web.
+* **Añadir rápido y tu perfil de usuario:** En la esquina superior derecha tienes el botón **Añadir rápido ▾** para crear un contenido nuevo directamente y el icono de tu perfil de GitHub, donde encontrarás la opción **Cerrar sesión** (*Log out*).
 
 ---
 
