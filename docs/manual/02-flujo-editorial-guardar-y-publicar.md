@@ -15,24 +15,24 @@ Cuando estás editando una noticia o una página, tu trabajo pasa por tres fases
 (Solo tú lo ves)           (Para repasar)               (Visto bueno)             (¡En internet!)
 ```
 
-1. **Borrador (Draft):** Es tu zona de trabajo privada. Puedes escribir, borrar párrafos, cambiar fotos y pulsar **Guardar**. Las familias **no pueden ver nada de esto** en la web pública.
-2. **En revisión (In review):** Es una etiqueta organizativa para avisar a tus compañeras o compañeros de la directiva de que has terminado de redactar el texto y está listo para una segunda lectura.
-   > ℹ️ **Aclaración importante:** El sistema técnico **no bloquea ni exige obligatoriamente** la firma de una segunda persona para publicar. Puedes publicar directamente si tú misma tienes la responsabilidad de ese contenido; mover la tarjeta a "En revisión" es simplemente una ayuda visual interna para que el equipo de la ANPA se organice mejor.
-3. **Listo (Ready to publish):** Significa que el texto ya está revisado y no tiene erratas. Desde este estado (o directamente desde el editor), se pulsa el botón definitivo de publicación.
+1. **Borrador (Draft):** Es tu zona de trabajo privada. Puedes escribir, borrar párrafos, cambiar fotos y pulsar **Guardar**. Guardar un borrador **no publica nada**: tus cambios quedan guardados de forma privada en GitHub y las familias **no pueden verlos** ni en la web pública ni en el buscador.
+2. **En revisión (In review):** Es un estado organizativo para avisar a tus compañeras o compañeros de la directiva de que has terminado de redactar el contenido y está preparado para una segunda lectura.
+   > ℹ️ **Aclaración importante:** Cualquier persona editora autorizada puede gestionar por sí misma todo el flujo editorial (`Borrador` → `En revisión` → `Listo` → `Publicar`) **sin necesidad de esperar la aprobación obligatoria de otra persona**. El sistema técnico no bloquea la publicación; usar las columnas de revisión es simplemente una ayuda visual opcional para organizar el trabajo en equipo.
+3. **Listo (Ready):** Significa que el texto ya está revisado y no tiene erratas. Desde este estado (o directamente desde el botón **Publicar ▾** del editor), puedes hacer que el contenido se publique en internet.
 
 ---
 
 ## 2. Los botones que verás en la parte superior del editor
 
-Cuando abres cualquier noticia o página para editar, en la barra superior verás siempre estos botones:
+Cuando abres cualquier noticia o página para editar, justo debajo de la cabecera institucional verás siempre esta barra superior de acciones:
 
-![Barra superior de acciones en el editor de Decap CMS](img/CAP-03-BOTONES-SUPERIORES.png)
-*Figura 3: Barra superior de acciones en el editor mostrando el estado de guardado ("CAMBIOS GUARDADOS"), el selector de estado ("Publicado ▾"), el botón "Eliminar entrada" y el control de vista previa.*
+![Barra superior de acciones del editor de Decap CMS en producción con Guardar, Estado: Borrador, Publicar y Eliminar entrada no publicada](img/CAP-03-BOTONES-SUPERIORES.png)
+*Figura 3: Barra superior del editor de Decap CMS en producción mostrando la colección activa, el indicador "CAMBIOS GUARDADOS" y los botones "Guardar", "Estado: Borrador ▾", "Publicar ▾" y "Eliminar entrada no publicada".*
 
-* **Indicador de guardado:** Muestra en verde `CAMBIOS GUARDADOS` o el botón para guardar cambios. Siempre que pulses este botón, tu trabajo queda a salvo en GitHub en una rama de borrador privada.
-* **Selector de Estado:** Te permite comprobar o cambiar el estado entre borrador y publicado.
-* **Botón de publicación:** Al hacer clic, gestiona el despliegue a la web pública.
-* **Botón de vista previa:** Te permite alternar entre ver la pantalla partida (formulario a la izquierda y diseño a la derecha) o ver el formulario a pantalla completa.
+* **Guardar y `CAMBIOS GUARDADOS`:** El botón **Guardar** almacena tu trabajo en GitHub como un **borrador privado** sin alterar la web pública. Cuando no hay modificaciones pendientes de guardar, el indicador de la izquierda aparece en verde con el texto **CAMBIOS GUARDADOS**.
+* **Selector de estado (`Estado: Borrador ▾`):** Te permite cambiar directamente el estado editorial de la entrada entre **Borrador**, **En revisión** y **Listo** sin salir del editor.
+* **Botón de publicación (`Publicar ▾`):** Es el control que realmente publica tu contenido en la web oficial. Al pulsarlo puedes elegir **Publicar ahora** para que los cambios pasen a ser visibles para las familias. *(Recuerda: **Guardar** solo guarda un borrador privado; **Publicar ahora** lo hace público).*
+* **Eliminar entrada no publicada:** Elimina por completo un borrador que todavía no se ha publicado, dejándolo borrado del tablero editorial y sin rastro en la web pública. *(Cuando editas un contenido que ya está publicado, este botón se muestra como **Eliminar entrada**).*
 
 ---
 
@@ -61,13 +61,13 @@ En la pestaña superior **Flujo Editorial** puedes consultar el tablero visual c
 Desde este tablero puedes:
 * **Hacer clic en cualquier tarjeta** para abrirla y seguir editando donde lo dejaste.
 * **Arrastrar tarjetas** de una columna a otra con el ratón para ordenar el trabajo del equipo.
-* **Publicar directamente:** Las tarjetas que están en la columna *Listos* tienen un botón rápido para publicar de golpe.
+* **Publicar directamente:** Las tarjetas que están en la columna *Listo* tienen un botón rápido para publicar de golpe.
 
 ---
 
 ## 5. ¿Qué ocurre exactamente tras pulsar "Publicar ahora"?
 
-Cuando pulsas el botón verde **Publicar** y confirmas haciendo clic en **Publicar ahora**, el sistema pone en marcha un engranaje automático en tres fases:
+Cuando pulsas el botón **Publicar ▾** y confirmas haciendo clic en **Publicar ahora**, el sistema pone en marcha un engranaje automático en tres fases:
 
 1. **Segundo 0 a 5:** Decap CMS toma tu borrador y lo fusiona en la rama principal (`main`) de GitHub.
 2. **Segundo 5 a 60:** El servidor de Netlify detecta automáticamente la novedad y ejecuta a nuestro constructor (Eleventy), que recompone todas las páginas afectadas y actualiza el índice del buscador general.
